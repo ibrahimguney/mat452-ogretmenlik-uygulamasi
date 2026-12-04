@@ -1,14 +1,19 @@
-# MAT 452 Öğretmenlik Uygulaması
+# MAT 452 Öğretmenlik Uygulaması II
 
-Öğretmen adayları için Türkçe ders takvimi ve haftalık uygulama görevleri.
+Öğretmen adayları için 15 haftalık ders takvimi ve önerilen uygulama görevleri.
+Üniversitenin ders kataloğundaki kod MBZ 452’dir.
 
-| Hafta | İçerik |
+| Hafta | İzlencedeki konu |
 | --- | --- |
-| 1–6 | Hazırlık ve dersler |
-| 7 | Tekrar ve ara sınava hazırlık |
-| 8 | Ara sınav |
-| 9–12 | Dersler ve uygulama |
+| 1 | Ders hakkında genel bilgilendirme |
+| 2 | Ders yönergesinin tartışılması |
+| 3 | Uygulama okullarına gitme, yöneticiler ve öğretmenlerle tanışma |
+| 4–7 | Ders planı hazırlama ve öğretim etkinliğini uygulama |
+| 8 | Vize haftası |
+| 9–15 | Ders planı hazırlama ve öğretim etkinliğini uygulama |
 
-Haftalık konu ve görevler taslaktır. Yedinci hafta hazırlık olarak planlandı. Sınavın tarihi, saati ve uygulama biçimi ders duyurusuyla belirlenir.
+Takvim, izlencenin 1–15. haftalarını kapsar. Vize haftasının ayrıntıları ders duyurusuyla belirlenir. İzlencede değerlendirme yöntemleri ödev ve performans görevi olarak belirtilir. Sitedeki haftalık görevler, izlence konularını somutlaştıran önerilerdir.
 
 Siteyi yerelde görmek için `dist/index.html` dosyasını bir tarayıcıda açın. Haftalık içerikler `dist/app.js` dosyasında yer alır.
+
+[İstanbul Sabahattin Zaim Üniversitesi · MBZ 452 ders izlencesi](https://www.izu.edu.tr/akademik/fakulteler/egitim-fakultesi/bolumler/ilkogretim-matematik-ogretmenligi/ders/mbz-452)
