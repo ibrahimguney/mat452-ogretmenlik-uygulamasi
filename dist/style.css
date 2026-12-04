@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light;
+  font-family: "Aptos", "Segoe UI", system-ui, sans-serif;
+  background: #f0f6f5;
+  color: #102b31;
+  --ink: #102b31;
+  --muted: #435c60;
+  --line: #d1e2df;
+  --teal: #006453;
+}
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.55; }
+a { color: inherit; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid #a04b00; outline-offset: 4px; }
+[hidden] { display: none !important; }
+.wrap { width: min(72rem, 100% - 3rem); margin-inline: auto; }
+.skip { position: absolute; left: 1rem; top: .5rem; background: white; padding: .5rem; transform: translateY(-150%); }
+.skip:focus { transform: none; }
+.top { background: #0d2c33; color: #f2fffc; }
+.brand { min-height: 4.1rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.brand > span { letter-spacing: .12em; font-size: 1.05rem; }
+.brand strong { color: #8debd2; }
+.brand a { text-underline-offset: .28em; }
+.hero {
+  color: #f3fffc;
+  background: radial-gradient(ellipse at 82% 20%, #21564e, transparent 62%), #102f38;
+  border-top: 1px solid #365c5c;
+}
+.hero-content { padding-block: clamp(2.5rem, 7vw, 5.5rem); display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(2rem, 7vw, 6rem); align-items: center; }
+.tag { font-weight: 700; color: #a2ebd9; margin: 0; }
+h1 { font-size: clamp(2.5rem, 6.3vw, 5.25rem); line-height: .99; letter-spacing: -.058em; margin: .9rem 0 1.2rem; }
+.hero p:not(.tag) { max-width: 33rem; color: #dcecea; margin-bottom: 1.5rem; font-size: 1.1rem; }
+.cta { display: inline-block; padding: .65rem 1rem; border-radius: .6rem; background: #a2ebd9; color: #0b3b34; text-decoration: none; font-weight: 750; }
+.cta:hover { background: #c9fff1; }
+.sequence { border: 1px solid #537872; border-radius: 1rem; padding: 1.2rem 1.35rem; background: #153840; }
+.sequence h2 { margin: 0 0 .45rem; font-size: 1.15rem; }
+.sequence ol { padding: 0; margin: 0; list-style: none; }
+.sequence li { display: grid; grid-template-columns: 7.8rem 1fr; gap: .5rem; padding: .65rem 0; border-top: 1px solid #43645f; }
+.sequence span { color: #a2ebd9; font-variant-numeric: tabular-nums; }
+.sequence .exam, .sequence .exam span { color: #ffdb9d; font-weight: 750; }
+.calendar { padding-block: 3rem 4rem; }
+.calendar h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; letter-spacing: -.035em; margin: 0; }
+.intro { color: var(--muted); margin: .6rem 0 1rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.15rem; }
+.filters button { border: 1px solid #9bbdb6; background: white; padding: .45rem .85rem; border-radius: 2rem; color: var(--ink); cursor: pointer; }
+.filters button:hover { background: #e0f2ed; }
+.filters button[aria-pressed="true"] { background: var(--teal); color: white; border-color: var(--teal); }
+.weeks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; align-items: start; }
+.week { border: 1px solid var(--line); border-left: 4px solid #007e6b; background: white; border-radius: .7rem; }
+.week[data-kind="last"] { border-left-color: #365c94; }
+.week[data-kind="exam"] { background: #fff6e4; border-color: #e5c58e; border-left-color: #a45700; }
+.week summary { cursor: pointer; padding: .95rem 1rem; list-style: none; }
+.week summary::-webkit-details-marker { display: none; }
+.week summary:hover { background: #0064530a; }
+.week-meta { display: flex; justify-content: space-between; gap: .6rem; color: var(--muted); font-size: .9rem; font-weight: 650; }
+.week-meta::after { content: "+"; font-size: 1.15rem; line-height: 1; }
+.week[open] .week-meta::after { content: "−"; }
+.week-title { display: block; margin-top: .3rem; font-weight: 750; font-size: 1.1rem; }
+.week-body { padding: 0 1rem .95rem; }
+.week-body p { margin: .5rem 0 0; }
+footer { border-top: 1px solid var(--line); padding-block: 1.2rem; color: var(--muted); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 56rem) { .weeks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 42rem) {
+  .wrap { width: min(72rem, 100% - 2rem); }
+  .hero-content, .weeks { grid-template-columns: 1fr; }
+  .sequence li { grid-template-columns: 7rem 1fr; }
+}

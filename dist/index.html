@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MAT 452 Öğretmenlik Uygulaması için 12 haftalık ders takvimi ve haftalık görevler.">
+<title>MAT 452 · Öğretmenlik Uygulaması</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#takvim">Takvime geç</a>
+<header class="top">
+  <div class="wrap brand"><span>MAT <strong>452</strong></span><a href="#takvim">Ders takvimi</a></div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-content">
+      <div>
+        <p class="tag">12 haftalık ders planı</p>
+        <h1>Öğretmenlik<br>Uygulaması</h1>
+        <p>Matematik dersini gözlemle, planla, uygula ve aldığın geri bildirimle geliştir.</p>
+        <a class="cta" href="#takvim">Haftaları incele</a>
+      </div>
+      <div class="sequence">
+        <h2>Dönem akışı</h2>
+        <ol>
+          <li><span>1–6. hafta</span> Hazırlık ve dersler</li>
+          <li><span>7. hafta</span> Tekrar ve sınava hazırlık</li>
+          <li class="exam"><span>8. hafta</span> Ara sınav</li>
+          <li><span>9–12. hafta</span> Dersler ve uygulama</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section class="wrap calendar" id="takvim">
+    <h2>Ders takvimi</h2>
+    <p class="intro">Haftalık konu ve görevler taslaktır. Bir haftanın kartını açarak ayrıntılarını görebilirsin.</p>
+    <div class="filters" role="group" aria-label="Haftaları filtrele">
+      <button type="button" data-filter="all" aria-pressed="true">Tüm haftalar</button>
+      <button type="button" data-filter="first" aria-pressed="false">1–7. hafta</button>
+      <button type="button" data-filter="exam" aria-pressed="false">Ara sınav</button>
+      <button type="button" data-filter="last" aria-pressed="false">9–12. hafta</button>
+    </div>
+    <p id="count" role="status" class="sr-only"></p>
+    <div class="weeks" id="weeks"></div>
+    <noscript>Haftalık kartları görüntülemek için tarayıcında JavaScript’i etkinleştir.</noscript>
+  </section>
+</main>
+<footer><div class="wrap">MAT 452 · Öğretmenlik Uygulaması</div></footer>
+</body>
+</html>
