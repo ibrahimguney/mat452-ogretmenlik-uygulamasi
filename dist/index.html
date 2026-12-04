@@ -3,50 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MAT 452 Öğretmenlik Uygulaması için 12 haftalık ders takvimi ve haftalık görevler.">
-<title>MAT 452 · Öğretmenlik Uygulaması</title>
+<meta name="description" content="MAT 452 Öğretmenlik Uygulaması II için 15 haftalık ders takvimi ve uygulama görevleri.">
+<title>MAT 452 · Öğretmenlik Uygulaması II</title>
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#takvim">Takvime geç</a>
 <header class="top">
-  <div class="wrap brand"><span>MAT <strong>452</strong></span><a href="#takvim">Ders takvimi</a></div>
+  <div class="wrap brand"><span>MAT <strong>452</strong></span><nav aria-label="Ders bölümleri"><a href="#takvim">Ders takvimi</a> <a href="#izlence">Ders bilgileri</a></nav></div>
 </header>
 <main>
   <section class="hero">
     <div class="wrap hero-content">
       <div>
-        <p class="tag">12 haftalık ders planı</p>
-        <h1>Öğretmenlik<br>Uygulaması</h1>
+        <p class="tag">15 haftalık ders planı</p>
+        <h1>Öğretmenlik<br>Uygulaması II</h1>
         <p>Matematik dersini gözlemle, planla, uygula ve aldığın geri bildirimle geliştir.</p>
         <a class="cta" href="#takvim">Haftaları incele</a>
       </div>
       <div class="sequence">
         <h2>Dönem akışı</h2>
         <ol>
-          <li><span>1–6. hafta</span> Hazırlık ve dersler</li>
-          <li><span>7. hafta</span> Tekrar ve sınava hazırlık</li>
-          <li class="exam"><span>8. hafta</span> Ara sınav</li>
-          <li><span>9–12. hafta</span> Dersler ve uygulama</li>
+          <li><span>1–3. hafta</span> Yönerge ve uygulama okuluyla tanışma</li>
+          <li><span>4–7. hafta</span> Ders planı ve öğretim uygulaması</li>
+          <li class="exam"><span>8. hafta</span> Vize haftası</li>
+          <li><span>9–15. hafta</span> Ders planı ve öğretim uygulaması</li>
         </ol>
       </div>
     </div>
   </section>
   <section class="wrap calendar" id="takvim">
     <h2>Ders takvimi</h2>
-    <p class="intro">Haftalık konu ve görevler taslaktır. Bir haftanın kartını açarak ayrıntılarını görebilirsin.</p>
+    <p class="intro">Haftalık konular üniversitenin izlencesine dayanır. Hazırlığı ve önerilen uygulama görevini görmek için hafta kartını aç.</p>
     <div class="filters" role="group" aria-label="Haftaları filtrele">
       <button type="button" data-filter="all" aria-pressed="true">Tüm haftalar</button>
       <button type="button" data-filter="first" aria-pressed="false">1–7. hafta</button>
-      <button type="button" data-filter="exam" aria-pressed="false">Ara sınav</button>
-      <button type="button" data-filter="last" aria-pressed="false">9–12. hafta</button>
+      <button type="button" data-filter="exam" aria-pressed="false">Vize haftası</button>
+      <button type="button" data-filter="last" aria-pressed="false">9–15. hafta</button>
     </div>
     <p id="count" role="status" class="sr-only"></p>
     <div class="weeks" id="weeks"></div>
     <noscript>Haftalık kartları görüntülemek için tarayıcında JavaScript’i etkinleştir.</noscript>
   </section>
+  <section class="wrap syllabus" id="izlence">
+    <h2>Ders bilgileri</h2>
+    <p>İstanbul Sabahattin Zaim Üniversitesi · Eğitim Fakültesi · İlköğretim Matematik Öğretmenliği</p>
+    <p>Üniversite izlencesindeki ders kodu MBZ 452. Zorunlu lisans dersi, 12 AKTS, 2 saat teori ve 6 saat uygulama.</p>
+    <h3>Amaç</h3>
+    <p>Öğretmen adaylarının matematik eğitimi ve öğretmenlik bilgilerini MEB’e bağlı ortaokullarda kullanmalarını sağlamak. Uygulama öğretmeni ve uygulama öğretim elemanı, planlanan ve yürütülen çalışmaları değerlendirir.</p>
+    <h3>Öğrenme çıktıları</h3>
+    <ul>
+      <li>Kazanıma uygun etkinlik planlar ve tasarlar.</li>
+      <li>Matematiğe özgü materyaller hazırlar ve etkili kullanır.</li>
+      <li>Ölçme, değerlendirme ve yansıtma yapar.</li>
+      <li>Uygulama deneyimlerini ve öz değerlendirmesini raporlar.</li>
+      <li>Sınıf yönetimi, öğretimi planlama ve uygulama becerilerini geliştirir.</li>
+      <li>Özel öğretim yöntemlerini bireysel ve grupla mikro öğretimde kullanır.</li>
+      <li>Öğretmenlikle ilgili kanunları tanır ve açıklayabilir.</li>
+      <li>Okulun idari teşkilat şemasını tanır.</li>
+    </ul>
+    <h3>Öğretim ve değerlendirme</h3>
+    <p>Öğretim yöntemleri soru-cevap, tartışma ve örnek olaydır. İzlencede ölçme ve değerlendirme yöntemleri ödev ve performans görevi olarak belirtilir. Uygulama saati ve değerlendirme ayrıntıları için ders duyurularını takip et.</p>
+    <p><a href="https://www.izu.edu.tr/akademik/fakulteler/egitim-fakultesi/bolumler/ilkogretim-matematik-ogretmenligi/ders/mbz-452">Üniversitenin MBZ 452 izlencesi</a></p>
+  </section>
 </main>
-<footer><div class="wrap">MAT 452 · Öğretmenlik Uygulaması</div></footer>
+<footer><div class="wrap">MAT 452 · Öğretmenlik Uygulaması II</div></footer>
 </body>
 </html>
