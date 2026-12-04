@@ -1,16 +1,21 @@
+const practiceTitle = "Ders planı hazırlama ve öğretim etkinliğini uygulama";
+
 const weeks = [
-  ["first", "Derse ve uygulama okuluna giriş", "Uygulama sürecini ve öğretmen adayının sorumluluklarını tanı.", "Bir gözlem planı ve rehber öğretmene soracağın üç soru hazırla."],
-  ["first", "Matematik dersini gözlemleme", "Dersin akışını, soru türlerini ve katılımı incele.", "Gözlemlerini somut sınıf içi örneklerle kaydet."],
-  ["first", "Kazanım ve ders planı", "Bir matematik kazanımını ders hedefi ve öğrenme etkinliğiyle eşleştir.", "Seçtiğin kazanım için bir ders planı taslağı yaz."],
-  ["first", "Etkinlik ve materyal tasarımı", "Bir matematik kavramı için uygun temsil ve materyal seç.", "Bir etkinlik hazırla ve öğrencilerin kullanacağı yönergeyi yaz."],
-  ["first", "Öğrenci düşüncesi ve kavram yanılgıları", "Öğrencinin bir çözümde izlediği mantığı ve olası yanılgıları incele.", "Bir örnek çözüm için düşünmeyi açığa çıkaran iki soru hazırla."],
-  ["first", "Mikro öğretim ve geri bildirim", "Kısa bir ders bölümünü uygula ve akran geri bildirimini değerlendir.", "Kısa bir anlatım hazırla ve geri bildirimden sonra planını güncelle."],
-  ["first", "Tekrar ve sınava hazırlık", "İlk altı haftanın konularını bir ders örneği üzerinden gözden geçir.", "Ders planı, etkinlik ve değerlendirme arasındaki ilişkiyi bir örnekle açıkla."],
-  ["exam", "Ara sınav", "Ara sınav 8. haftadadır.", "Sınav tarihi, saati ve uygulama biçimi için ders duyurusunu takip et."],
-  ["last", "Sınıf içi öğretim uygulaması", "Planlanan matematik dersini uygula ve öğrenci tepkilerini gözlemle.", "Planınla uygulamanı karşılaştıran kısa bir değerlendirme yaz."],
-  ["last", "Biçimlendirici değerlendirme", "Öğrenme kanıtı toplamak için kısa bir değerlendirme hazırla.", "Bir çıkış bileti tasarla ve yanıtları nasıl yorumlayacağını belirt."],
-  ["last", "Geri bildirimle yeniden planlama", "Uygulamadan elde ettiğin gözlemlerle ders planını iyileştir.", "İki değişikliği seç ve her birinin gerekçesini yaz."],
-  ["last", "Portfolyo ve yansıtma", "Planlarını, uygulama örneklerini ve gelişim alanlarını gözden geçir.", "Portfolyon için örneklerini seç ve dönem sonu yansıtmanı yaz."]
+  ["first", "Ders hakkında genel bilgilendirme", "Uygulama sürecini, rollerini ve dersin öğrenme çıktılarını incele.", "Dönem boyunca geliştirmek istediğin iki öğretmenlik becerisini belirle."],
+  ["first", "Ders yönergesinin tartışılması", "Ders yönergesini okuyup uygulama öğrencisinin sorumluluklarını incele.", "Tartışmak üzere yönergeyle ilgili iki soru hazırla."],
+  ["first", "Uygulama okuluyla tanışma", "Uygulama okulunu ziyaret et, yöneticiler ve öğretmenlerle tanış.", "Okulun yönetim yapısını ve uygulama sürecindeki görev paylaşımını özetle."],
+  ["first", practiceTitle, "Yıllık plandan bir matematik kazanımı seç ve günlük ders akışını hazırla.", "Ders akışını uygula ve uygulama öğretmeninden geri bildirim al."],
+  ["first", practiceTitle, "Kazanıma uygun bir etkinlik ve matematik materyali hazırla.", "Materyali uygulamada kullan ve öğrenci tepkileri üzerine kısa bir not yaz."],
+  ["first", practiceTitle, "Bir matematik kavramını öğretmek için yöntem ve soru türlerini belirle.", "Etkinliği uygula ve öğrencilerin çözüm yollarını karşılaştır."],
+  ["first", practiceTitle, "Ders planında sınıf yönetimini ve geçişleri planla.", "Uygulamada işe yarayan bir düzenlemeyi ve geliştireceğin bir adımı kaydet."],
+  ["exam", "Vize haftası", "İzlencede 8. hafta vize haftası olarak yer alır.", "Sınavın tarih, saat ve uygulama bilgileri için ders duyurularını takip et."],
+  ["last", practiceTitle, "Öğrencilerin daha önceki çözüm yollarına göre bir ders planı hazırla.", "Etkinliği uygula ve yaygın bir kavram yanılgısına yönelik bir soru tasarla."],
+  ["last", practiceTitle, "Matematiksel bir kavramı iki farklı temsille açıklayan etkinlik hazırla.", "Uygulamada hangi temsilin hangi öğrenci yanıtlarını ortaya çıkardığını kaydet."],
+  ["last", practiceTitle, "Ders sırasında öğrenme kanıtı toplayacak kısa bir ölçme aracı planla.", "Etkinliği uygula ve öğrenci yanıtlarına göre bir sonraki öğretim adımını belirle."],
+  ["last", practiceTitle, "Eşli veya grup çalışması için yönerge ve görev paylaşımı planla.", "Etkinliği uygulayıp grupların katılımı üzerine gözlemlerini yaz."],
+  ["last", practiceTitle, "Önceki uygulamadan aldığın geri bildirimle bir ders planını geliştir.", "Güncellenen etkinliği uygula ve yaptığın değişiklikleri gerekçelendir."],
+  ["last", practiceTitle, "Farklı öğrenme ihtiyaçları için destekleyici sorular ve ek görevler tasarla.", "Etkinliği uygula ve hangi desteğin hangi öğrenci ihtiyacına karşılık verdiğini değerlendir."],
+  ["last", practiceTitle, "Bir matematik dersinin planını tamamla ve uygula.", "Ders planı, uygulama gözlemi ve geri bildirimlerden hareketle öz değerlendirme raporu hazırla."]
 ];
 
 const list = document.querySelector("#weeks");
@@ -33,11 +38,13 @@ function makeWeek([kind, title, focus, task], index) {
   body.className = "week-body";
   const description = document.createElement("p");
   description.textContent = focus;
+  const preparation = document.createElement("p");
+  preparation.textContent = kind === "exam" ? "Hazırlık · Vize haftası" : "Hazırlık · Okuma";
   const assignment = document.createElement("p");
   const label = document.createElement("strong");
-  label.textContent = kind === "exam" ? "Duyuru · " : "Haftalık görev · ";
+  label.textContent = kind === "exam" ? "Duyuru · " : "Önerilen görev · ";
   assignment.append(label, task);
-  body.append(description, assignment);
+  body.append(description, preparation, assignment);
   card.append(summary, body);
   return card;
 }
