@@ -16,4 +16,8 @@ Takvim, izlencenin 1–15. haftalarını kapsar. Vize haftasının ayrıntılar�
 
 Siteyi yerelde görmek için `dist/index.html` dosyasını bir tarayıcıda açın. Haftalık içerikler `dist/app.js` dosyasında yer alır.
 
+## Haftalık materyaller
+
+- [12. hafta · Grup çalışmasıyla matematik öğretimi](dist/hafta-12.html)
+
 [İstanbul Sabahattin Zaim Üniversitesi · MBZ 452 ders izlencesi](https://www.izu.edu.tr/akademik/fakulteler/egitim-fakultesi/bolumler/ilkogretim-matematik-ogretmenligi/ders/mbz-452)
