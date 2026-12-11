@@ -12,7 +12,7 @@ const weeks = [
   ["last", practiceTitle, "Öğrencilerin daha önceki çözüm yollarına göre bir ders planı hazırla.", "Etkinliği uygula ve yaygın bir kavram yanılgısına yönelik bir soru tasarla."],
   ["last", practiceTitle, "Matematiksel bir kavramı iki farklı temsille açıklayan etkinlik hazırla.", "Uygulamada hangi temsilin hangi öğrenci yanıtlarını ortaya çıkardığını kaydet."],
   ["last", practiceTitle, "Ders sırasında öğrenme kanıtı toplayacak kısa bir ölçme aracı planla.", "Etkinliği uygula ve öğrenci yanıtlarına göre bir sonraki öğretim adımını belirle."],
-  ["last", practiceTitle, "Eşli veya grup çalışması için yönerge ve görev paylaşımı planla.", "Etkinliği uygulayıp grupların katılımı üzerine gözlemlerini yaz."],
+  ["last", practiceTitle, "Eşli veya grup çalışması için yönerge ve görev paylaşımı planla.", "Etkinliği uygulayıp grupların katılımı üzerine gözlemlerini yaz.", "hafta-12.html"],
   ["last", practiceTitle, "Önceki uygulamadan aldığın geri bildirimle bir ders planını geliştir.", "Güncellenen etkinliği uygula ve yaptığın değişiklikleri gerekçelendir."],
   ["last", practiceTitle, "Farklı öğrenme ihtiyaçları için destekleyici sorular ve ek görevler tasarla.", "Etkinliği uygula ve hangi desteğin hangi öğrenci ihtiyacına karşılık verdiğini değerlendir."],
   ["last", practiceTitle, "Bir matematik dersinin planını tamamla ve uygula.", "Ders planı, uygulama gözlemi ve geri bildirimlerden hareketle öz değerlendirme raporu hazırla."]
@@ -22,7 +22,7 @@ const list = document.querySelector("#weeks");
 const count = document.querySelector("#count");
 const filters = [...document.querySelectorAll("[data-filter]")];
 
-function makeWeek([kind, title, focus, task], index) {
+function makeWeek([kind, title, focus, task, resource], index) {
   const card = document.createElement("details");
   card.className = "week";
   card.dataset.kind = kind;
@@ -45,6 +45,14 @@ function makeWeek([kind, title, focus, task], index) {
   label.textContent = kind === "exam" ? "Duyuru · " : "Önerilen görev · ";
   assignment.append(label, task);
   body.append(description, preparation, assignment);
+  if (resource) {
+    const resourceRow = document.createElement("p");
+    const link = document.createElement("a");
+    link.href = resource;
+    link.textContent = `${index + 1}. hafta uygulama rehberi`;
+    resourceRow.append(link);
+    body.append(resourceRow);
+  }
   card.append(summary, body);
   return card;
 }
